@@ -1,0 +1,59 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node.js (如果后续添加)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# Python (如果后续添加)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.env
+*.egg-info/
+
+# Java (如果后续添加)
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# 日志
+logs/
+*.log
+
+# Docker
+.docker/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 构建产物
+dist/
+build/
+out/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
